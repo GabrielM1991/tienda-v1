@@ -1,0 +1,541 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B77873472FA7DF9C00D1E6BC /* ProductRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B778733C2FA7DF9C00D1E6BC /* ProductRowView.swift */; };
+		B77873482FA7DF9C00D1E6BC /* tienda_v1Document.swift in Sources */ = {isa = PBXBuildFile; fileRef = B77873452FA7DF9C00D1E6BC /* tienda_v1Document.swift */; };
+		B77873492FA7DF9C00D1E6BC /* SessionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B778732A2FA7DF9C00D1E6BC /* SessionViewModel.swift */; };
+		B778734A2FA7DF9C00D1E6BC /* tienda_v1App.swift in Sources */ = {isa = PBXBuildFile; fileRef = B77873442FA7DF9C00D1E6BC /* tienda_v1App.swift */; };
+		B778734B2FA7DF9C00D1E6BC /* ProductListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B778733B2FA7DF9C00D1E6BC /* ProductListView.swift */; };
+		B778734C2FA7DF9C00D1E6BC /* CartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B77873352FA7DF9C00D1E6BC /* CartView.swift */; };
+		B778734D2FA7DF9C00D1E6BC /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B77873422FA7DF9C00D1E6BC /* ContentView.swift */; };
+		B778734E2FA7DF9C00D1E6BC /* ProductsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B77873322FA7DF9C00D1E6BC /* ProductsViewModel.swift */; };
+		B778734F2FA7DF9C00D1E6BC /* Product.swift in Sources */ = {isa = PBXBuildFile; fileRef = B778732D2FA7DF9C00D1E6BC /* Product.swift */; };
+		B77873502FA7DF9C00D1E6BC /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = B778732F2FA7DF9C00D1E6BC /* User.swift */; };
+		B77873512FA7DF9C00D1E6BC /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B77873372FA7DF9C00D1E6BC /* HomeView.swift */; };
+		B77873522FA7DF9C00D1E6BC /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B778733E2FA7DF9C00D1E6BC /* ProfileView.swift */; };
+		B77873532FA7DF9C00D1E6BC /* ProductAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = B778732E2FA7DF9C00D1E6BC /* ProductAPI.swift */; };
+		B77873542FA7DF9C00D1E6BC /* UsersViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B77873332FA7DF9C00D1E6BC /* UsersViewModel.swift */; };
+		B77873552FA7DF9C00D1E6BC /* CartViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B77873312FA7DF9C00D1E6BC /* CartViewModel.swift */; };
+		B77873562FA7DF9C00D1E6BC /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B77873392FA7DF9C00D1E6BC /* LoginView.swift */; };
+		B77873582FA7DF9C00D1E6BC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B77873412FA7DF9C00D1E6BC /* Assets.xcassets */; };
+		B7FD07EB2FA929380027400B /* ProductDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7FD07EA2FA929360027400B /* ProductDetailView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B778732A2FA7DF9C00D1E6BC /* SessionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionViewModel.swift; sourceTree = "<group>"; };
+		B778732D2FA7DF9C00D1E6BC /* Product.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Product.swift; sourceTree = "<group>"; };
+		B778732E2FA7DF9C00D1E6BC /* ProductAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductAPI.swift; sourceTree = "<group>"; };
+		B778732F2FA7DF9C00D1E6BC /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		B77873312FA7DF9C00D1E6BC /* CartViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartViewModel.swift; sourceTree = "<group>"; };
+		B77873322FA7DF9C00D1E6BC /* ProductsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductsViewModel.swift; sourceTree = "<group>"; };
+		B77873332FA7DF9C00D1E6BC /* UsersViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsersViewModel.swift; sourceTree = "<group>"; };
+		B77873352FA7DF9C00D1E6BC /* CartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartView.swift; sourceTree = "<group>"; };
+		B77873372FA7DF9C00D1E6BC /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B77873392FA7DF9C00D1E6BC /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		B778733B2FA7DF9C00D1E6BC /* ProductListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductListView.swift; sourceTree = "<group>"; };
+		B778733C2FA7DF9C00D1E6BC /* ProductRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductRowView.swift; sourceTree = "<group>"; };
+		B778733E2FA7DF9C00D1E6BC /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		B77873412FA7DF9C00D1E6BC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B77873422FA7DF9C00D1E6BC /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B77873432FA7DF9C00D1E6BC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B77873442FA7DF9C00D1E6BC /* tienda_v1App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = tienda_v1App.swift; sourceTree = "<group>"; };
+		B77873452FA7DF9C00D1E6BC /* tienda_v1Document.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = tienda_v1Document.swift; sourceTree = "<group>"; };
+		B7FD07EA2FA929360027400B /* ProductDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailView.swift; sourceTree = "<group>"; };
+		B7FEE3DA2F9A9AFC0069A5AC /* tienda-v1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "tienda-v1.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B733847E2FAA8E65007BDDC1 /* Network */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Network;
+			sourceTree = "<group>";
+		};
+		B73384882FAA8EC2007BDDC1 /* Repository */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Repository;
+			sourceTree = "<group>";
+		};
+		B77873592FA7ECA800D1E6BC /* Services */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B7FEE3D72F9A9AFC0069A5AC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B778732B2FA7DF9C00D1E6BC /* Session */ = {
+			isa = PBXGroup;
+			children = (
+				B778732A2FA7DF9C00D1E6BC /* SessionViewModel.swift */,
+			);
+			path = Session;
+			sourceTree = "<group>";
+		};
+		B778732C2FA7DF9C00D1E6BC /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				B733847E2FAA8E65007BDDC1 /* Network */,
+				B778732B2FA7DF9C00D1E6BC /* Session */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		B77873302FA7DF9C00D1E6BC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B778732D2FA7DF9C00D1E6BC /* Product.swift */,
+				B778732E2FA7DF9C00D1E6BC /* ProductAPI.swift */,
+				B778732F2FA7DF9C00D1E6BC /* User.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B77873342FA7DF9C00D1E6BC /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B77873312FA7DF9C00D1E6BC /* CartViewModel.swift */,
+				B77873322FA7DF9C00D1E6BC /* ProductsViewModel.swift */,
+				B77873332FA7DF9C00D1E6BC /* UsersViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		B77873362FA7DF9C00D1E6BC /* Cart */ = {
+			isa = PBXGroup;
+			children = (
+				B77873352FA7DF9C00D1E6BC /* CartView.swift */,
+			);
+			path = Cart;
+			sourceTree = "<group>";
+		};
+		B77873382FA7DF9C00D1E6BC /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				B77873372FA7DF9C00D1E6BC /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		B778733A2FA7DF9C00D1E6BC /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				B77873392FA7DF9C00D1E6BC /* LoginView.swift */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
+		B778733D2FA7DF9C00D1E6BC /* Product */ = {
+			isa = PBXGroup;
+			children = (
+				B7FD07EA2FA929360027400B /* ProductDetailView.swift */,
+				B778733B2FA7DF9C00D1E6BC /* ProductListView.swift */,
+				B778733C2FA7DF9C00D1E6BC /* ProductRowView.swift */,
+			);
+			path = Product;
+			sourceTree = "<group>";
+		};
+		B778733F2FA7DF9C00D1E6BC /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				B778733E2FA7DF9C00D1E6BC /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		B77873402FA7DF9C00D1E6BC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B77873362FA7DF9C00D1E6BC /* Cart */,
+				B77873382FA7DF9C00D1E6BC /* Home */,
+				B778733A2FA7DF9C00D1E6BC /* Login */,
+				B778733D2FA7DF9C00D1E6BC /* Product */,
+				B778733F2FA7DF9C00D1E6BC /* Profile */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B77873462FA7DF9C00D1E6BC /* tienda-v1 */ = {
+			isa = PBXGroup;
+			children = (
+				B73384882FAA8EC2007BDDC1 /* Repository */,
+				B77873592FA7ECA800D1E6BC /* Services */,
+				B778732C2FA7DF9C00D1E6BC /* Core */,
+				B77873302FA7DF9C00D1E6BC /* Models */,
+				B77873342FA7DF9C00D1E6BC /* ViewModels */,
+				B77873402FA7DF9C00D1E6BC /* Views */,
+				B77873412FA7DF9C00D1E6BC /* Assets.xcassets */,
+				B77873422FA7DF9C00D1E6BC /* ContentView.swift */,
+				B77873432FA7DF9C00D1E6BC /* Info.plist */,
+				B77873442FA7DF9C00D1E6BC /* tienda_v1App.swift */,
+				B77873452FA7DF9C00D1E6BC /* tienda_v1Document.swift */,
+			);
+			path = "tienda-v1";
+			sourceTree = "<group>";
+		};
+		B7FEE3D12F9A9AFB0069A5AC = {
+			isa = PBXGroup;
+			children = (
+				B77873462FA7DF9C00D1E6BC /* tienda-v1 */,
+				B7FEE3DB2F9A9AFC0069A5AC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B7FEE3DB2F9A9AFC0069A5AC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B7FEE3DA2F9A9AFC0069A5AC /* tienda-v1.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B7FEE3D92F9A9AFC0069A5AC /* tienda-v1 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B7FEE3E72F9A9AFD0069A5AC /* Build configuration list for PBXNativeTarget "tienda-v1" */;
+			buildPhases = (
+				B7FEE3D62F9A9AFC0069A5AC /* Sources */,
+				B7FEE3D72F9A9AFC0069A5AC /* Frameworks */,
+				B7FEE3D82F9A9AFC0069A5AC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B733847E2FAA8E65007BDDC1 /* Network */,
+				B73384882FAA8EC2007BDDC1 /* Repository */,
+				B77873592FA7ECA800D1E6BC /* Services */,
+			);
+			name = "tienda-v1";
+			packageProductDependencies = (
+			);
+			productName = "tienda-v1";
+			productReference = B7FEE3DA2F9A9AFC0069A5AC /* tienda-v1.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B7FEE3D22F9A9AFB0069A5AC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					B7FEE3D92F9A9AFC0069A5AC = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = B7FEE3D52F9A9AFB0069A5AC /* Build configuration list for PBXProject "tienda-v1" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B7FEE3D12F9A9AFB0069A5AC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B7FEE3DB2F9A9AFC0069A5AC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B7FEE3D92F9A9AFC0069A5AC /* tienda-v1 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B7FEE3D82F9A9AFC0069A5AC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B77873582FA7DF9C00D1E6BC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B7FEE3D62F9A9AFC0069A5AC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B77873472FA7DF9C00D1E6BC /* ProductRowView.swift in Sources */,
+				B77873482FA7DF9C00D1E6BC /* tienda_v1Document.swift in Sources */,
+				B77873492FA7DF9C00D1E6BC /* SessionViewModel.swift in Sources */,
+				B778734A2FA7DF9C00D1E6BC /* tienda_v1App.swift in Sources */,
+				B778734B2FA7DF9C00D1E6BC /* ProductListView.swift in Sources */,
+				B778734C2FA7DF9C00D1E6BC /* CartView.swift in Sources */,
+				B778734D2FA7DF9C00D1E6BC /* ContentView.swift in Sources */,
+				B778734E2FA7DF9C00D1E6BC /* ProductsViewModel.swift in Sources */,
+				B778734F2FA7DF9C00D1E6BC /* Product.swift in Sources */,
+				B77873502FA7DF9C00D1E6BC /* User.swift in Sources */,
+				B77873512FA7DF9C00D1E6BC /* HomeView.swift in Sources */,
+				B77873522FA7DF9C00D1E6BC /* ProfileView.swift in Sources */,
+				B77873532FA7DF9C00D1E6BC /* ProductAPI.swift in Sources */,
+				B77873542FA7DF9C00D1E6BC /* UsersViewModel.swift in Sources */,
+				B77873552FA7DF9C00D1E6BC /* CartViewModel.swift in Sources */,
+				B77873562FA7DF9C00D1E6BC /* LoginView.swift in Sources */,
+				B7FD07EB2FA929380027400B /* ProductDetailView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B7FEE3E82F9A9AFD0069A5AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "tienda-v1/Info.plist";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UISupportsDocumentBrowser[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UISupportsDocumentBrowser[sdk=iphonesimulator*]" = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.aprendiendo.tienda-v1";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		B7FEE3E92F9A9AFD0069A5AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "tienda-v1/Info.plist";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UISupportsDocumentBrowser[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UISupportsDocumentBrowser[sdk=iphonesimulator*]" = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.aprendiendo.tienda-v1";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		B7FEE3EA2F9A9AFD0069A5AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B7FEE3EB2F9A9AFD0069A5AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B7FEE3D52F9A9AFB0069A5AC /* Build configuration list for PBXProject "tienda-v1" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B7FEE3EA2F9A9AFD0069A5AC /* Debug */,
+				B7FEE3EB2F9A9AFD0069A5AC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B7FEE3E72F9A9AFD0069A5AC /* Build configuration list for PBXNativeTarget "tienda-v1" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B7FEE3E82F9A9AFD0069A5AC /* Debug */,
+				B7FEE3E92F9A9AFD0069A5AC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B7FEE3D22F9A9AFB0069A5AC /* Project object */;
+}
